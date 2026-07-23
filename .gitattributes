@@ -1,0 +1,11 @@
+# Normalize line endings for text files; let Git auto-detect binaries.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.jks binary
+*.keystore binary
+*.otf binary
+*.ttf binary
